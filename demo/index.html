@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OrbitGuard — policy vault for AI-agent payments on Stellar</title>
+<style>
+  body{font-family:system-ui,sans-serif;background:#0b1020;color:#e8ecf8;margin:0;padding:2rem 1rem}
+  main{max-width:760px;margin:auto}
+  h1{font-size:2.2rem;margin-bottom:.2rem}
+  .tag{color:#9fb4ff;font-size:1.1rem}
+  .card{background:#141b33;border:1px solid #26315c;border-radius:12px;padding:1rem 1.2rem;margin:1rem 0}
+  code{word-break:break-all;color:#ffd479}
+  a{color:#7dd3fc}
+  li{margin:.35rem 0}
+  .ok{color:#4ade80}.no{color:#f87171}
+</style>
+</head>
+<body>
+<main>
+  <h1>🛰️ OrbitGuard</h1>
+  <p class="tag">Give your AI agent a wallet with rules, not your keys.</p>
+  <p>A Soroban vault that lets an AI agent pay merchants on Stellar inside
+  hard on-chain limits: per-transaction cap, daily cap, merchant allowlist,
+  expiry, and instant owner revoke — with an audit event (amount + memo hash)
+  for every payment.</p>
+
+  <div class="card">
+    <h2>Live on Stellar testnet</h2>
+    <p>Contract: <code>CBGDQKDIYGWWXP5GI3SEKAPIBVLGSB73ZNQZS3RVE5LVLZXNBNOKGFM6</code></p>
+    <p><a href="https://stellar.expert/explorer/testnet/contract/CBGDQKDIYGWWXP5GI3SEKAPIBVLGSB73ZNQZS3RVE5LVLZXNBNOKGFM6">View contract on Stellar Expert</a></p>
+    <p>Policy: per-tx cap <b>5 XLM</b> · daily cap <b>12 XLM</b> · native XLM</p>
+  </div>
+
+  <div class="card">
+    <h2>Demo run</h2>
+    <ul>
+      <li class="ok">Owner deposits 100 XLM, allowlists merchant</li>
+      <li class="ok">Agent pays merchant 3 XLM</li>
+      <li class="no">Agent tries 6 XLM — rejected (over per-tx cap)</li>
+      <li class="ok">Owner revokes agent</li>
+      <li class="no">Agent pays while revoked — rejected</li>
+      <li class="ok">Owner unrevokes, agent pays 2 XLM</li>
+      <li class="ok">Owner withdraws 10 XLM → vault balance 85 XLM</li>
+    </ul>
+    <p>Transaction hashes are listed in the repository README and
+    <code>demo-records.json</code>.</p>
+  </div>
+
+  <div class="card">
+    <h2>Why</h2>
+    <p>Agents increasingly pay for APIs, inference, and data. Owners need
+    bounded, revocable budgets enforced by the contract itself — not by
+    trusting the agent or a custodial API key. Stellar's fast, cheap
+    payments make per-request agent payments practical.</p>
+  </div>
+</main>
+</body>
+</html>

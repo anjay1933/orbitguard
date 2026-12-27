@@ -1,0 +1,72 @@
+{
+  "network": "testnet",
+  "owner": "GA4LDLG4AIUT6OWMLQVTV4J4LNUZNZ4FRDGKVSJ6RED356F2NOTDXUVS",
+  "agent": "GAIRTIGQB534JGTWL47FRC3VZCUIG2MGWNKTCYOKR5E7Z35KDGHUIE4V",
+  "merchant": "GATM3X3HKBTFVERHIWMJY7MM6LYR4PCDOF64IVAW7KIV5LT4OGVLU2SJ",
+  "token_native_sac": "CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC",
+  "steps": [
+    {
+      "label": "upload_wasm",
+      "tx": "e2da52e9b0b9614a63812112b645bf18882c01f06eee1598638056c6f073ee84",
+      "status": "GetTransactionStatus.SUCCESS"
+    },
+    {
+      "label": "create_contract",
+      "tx": "8b8778817f4524524b65747b7c6c26497911ab14148db70cccbda61b12345de4",
+      "status": "GetTransactionStatus.SUCCESS"
+    },
+    {
+      "label": "deposit_100_xlm",
+      "tx": "ebcae975e562999f624e2df592d66f79b71d90162fa425ae97ca9ab146c1d48a",
+      "status": "GetTransactionStatus.SUCCESS"
+    },
+    {
+      "label": "allow_merchant",
+      "tx": "f34cbd43ac51a8722efe64c8054ef9da0364c850c1eab3fc934ab04d1d0a277b",
+      "status": "GetTransactionStatus.SUCCESS"
+    },
+    {
+      "label": "agent_pay_3_xlm",
+      "tx": "824fd21cf1796322a63471c725b4714cadca39a21f01ba6eaa8dba0830568a3a",
+      "status": "GetTransactionStatus.SUCCESS"
+    },
+    {
+      "label": "agent_pay_over_cap_rejected",
+      "status": "REJECTED_IN_SIMULATION",
+      "detail": "Simulation transaction failed, the response contains error information."
+    },
+    {
+      "label": "revoke_agent",
+      "tx": "64e7fd2212e44b535a1acb986a888522f14571635c6e83ddc9bc0d13c35484ae",
+      "status": "GetTransactionStatus.SUCCESS"
+    },
+    {
+      "label": "agent_pay_while_revoked_rejected",
+      "status": "REJECTED_IN_SIMULATION",
+      "detail": "Simulation transaction failed, the response contains error information."
+    },
+    {
+      "label": "unrevoke_agent",
+      "tx": "93849d2819462fa0324756f37cd43594ce11291773bc915c5e12c79ddf4ee65a",
+      "status": "GetTransactionStatus.SUCCESS"
+    },
+    {
+      "label": "agent_pay_2_xlm",
+      "tx": "378548c4263ae7baf5cb0d98c1e2a18ae5b7f5286e77b8ca503b884e4b37c631",
+      "status": "GetTransactionStatus.SUCCESS"
+    },
+    {
+      "label": "owner_withdraw_10_xlm",
+      "tx": "ed2107a11820e6b138a2c2b9c0d7512db3c8fd6ffe4f66f487510155f65d7b96",
+      "status": "GetTransactionStatus.SUCCESS"
+    }
+  ],
+  "wasm_sha256": "568998655cffbc1f9828a24083cb7e0e9c421a13c76e0ba744d267a629621fa8",
+  "contract_id": "CBGDQKDIYGWWXP5GI3SEKAPIBVLGSB73ZNQZS3RVE5LVLZXNBNOKGFM6",
+  "views": {
+    "policy": "AAAAEAAAAAEAAAAEAAAACgAAAAAAAAAAAAAAAAL68IAAAAAKAAAAAAAAAAAAAAAABycOAAAAAAUAAAAAAAAAAAAAAAAAAAAA",
+    "balance": "AAAACgAAAAAAAAAAAAAAADKp+IA=",
+    "spent_today": "AAAACgAAAAAAAAAAAAAAAAL68IA=",
+    "stats": "AAAAEAAAAAEAAAACAAAACgAAAAAAAAAAAAAAAAL68IAAAAAFAAAAAAAAAAI="
+  }
+}
